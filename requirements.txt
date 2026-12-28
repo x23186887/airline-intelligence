@@ -4,3 +4,4 @@ psycopg2-binary==2.9.10
 streamlit==1.41.1
 scikit-learn==1.6.1
 mlflow-skinny==2.19.0
+pytest==8.3.4
