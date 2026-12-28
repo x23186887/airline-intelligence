@@ -21,3 +21,7 @@ f = f.assign(window=pd.cut(f["days_left"], [0, 3, 7, 14, 30, 50],
              labels=["1-3", "4-7", "8-14", "15-30", "31+"]))
 st.dataframe(f.pivot_table(index="airline", columns="window",
              values="price", aggfunc="mean", observed=False).round(0))
+
+fc = pd.read_sql("SELECT * FROM forecasts", engine)
+row = fc[fc["pair"] == pair].iloc[0]
+st.metric(f"Forecast for {row['month']:%B %Y}", f"{row['forecast']:,.0f} passengers")
