@@ -1,0 +1,20 @@
+Fare rows: 300153
+Missing values: 0
+Duplicate rows: 0
+Price range: 1105 to 123071
+Unusually high fares (kept): 19748
+Bangalore-Chennai: 2 missing months
+Bangalore-Delhi: 2 missing months
+Bangalore-Hyderabad: 3 missing months
+Bangalore-Kolkata: 3 missing months
+Bangalore-Mumbai: 2 missing months
+Chennai-Delhi: 3 missing months
+Chennai-Hyderabad: 2 missing months
+Chennai-Kolkata: 3 missing months
+Chennai-Mumbai: 3 missing months
+Delhi-Hyderabad: 3 missing months
+Delhi-Kolkata: 2 missing months
+Delhi-Mumbai: 2 missing months
+Hyderabad-Kolkata: 3 missing months
+Hyderabad-Mumbai: 3 missing months
+Kolkata-Mumbai: 3 missing months
